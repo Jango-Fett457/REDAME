@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RetroPixel - Tienda y Museo de Videojuegos Antiguos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>RETROPIXEL</h1>
+        <p>Tienda y club de videojuegos antiguos</p>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#destinos">Consolas</a>
+        <a href="#paquetes">Paquetes</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section id="inicio" class="bienvenida">
+            <h2>¡Bienvenido a RetroPixel!</h2>
+            <p>
+                Somos una tienda dedicada a rescatar y compartir la magia
+                de los videojuegos clásicos. Con nosotros podrás
+                revivir tus títulos favoritos, coleccionar consolas
+                históricas y disfrutar de la época dorada del gaming.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1000"
+                 alt="Consolas y videojuegos retro">
+        </section>
+
+        <!-- CONSOLAS / CATÁLOGO -->
+        <section id="destinos">
+            <h2>Nuestras épocas y consolas</h2>
+
+            <div class="contenedor">
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600"
+                         alt="Máquinas Arcade">
+                    <h3>Clásicos Arcade</h3>
+                    <p>Revive la emoción de las maquinitas de los años 80.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1531525645387-7f14be1bdbbd?w=600"
+                         alt="Consolas de 8 y 16 bits">
+                    <h3>Era 8 y 16 Bits</h3>
+                    <p>Cartuchos originales de NES, Super Nintendo y Sega.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600"
+                         alt="Consolas portátiles clásicas">
+                    <h3>Portátiles Retro</h3>
+                    <p>Lleva la nostalgia en tu bolsillo con Game Boy y más.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAQUETES -->
+        <section id="paquetes" class="paquetes">
+            <h2>Paquetes para coleccionistas</h2>
+
+            <h3>Paquete Nostalgia</h3>
+            <p>Consola clásica restaurada con dos controles y tres cartuchos.</p>
+
+            <h3>Paquete Cooperativo</h3>
+            <p>Juegos multijugador ideales para tardes con amigos o familia.</p>
+
+            <h3>Paquete Coleccionista</h3>
+            <p>Ediciones especiales, manuales originales y accesorios raros.</p>
+        </section>
+
+        <!-- PROMOCIONES -->
+        <section id="promociones">
+            <h2>¡Promociones especiales!</h2>
+            <p>
+                Aprovecha nuestros descuentos en cartuchos clásicos y
+                reparación de consolas antiguas.
+            </p>
+            <h3>¡Juega, colecciona y revive los clásicos!</h3>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto">
+            <h2>Contáctanos</h2>
+            <p>Teléfono: 311 000 0000</p>
+            <p>Correo: contacto@retropixel.com</p>
+            <p>Dirección: Tepic, Nayarit, México.</p>
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>RetroPixel - Tienda de videojuegos antiguos</p>
+
+        <p>
+            Síguenos en nuestras redes sociales:
+        </p>
+
+        <div class="redes">
+            <a href="https://www.facebook.com/">Facebook</a>
+            <a href="https://www.instagram.com/">Instagram</a>
+            <a href="https://www.youtube.com/">YouTube</a>
+        </div>
+
+        <p>Teléfono general: 311 000 0000</p>
+
+        <hr>
+
+        <p>Elaborada por Acme Diseño WEB Empresa</p>
+        <p>© 2026 Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
